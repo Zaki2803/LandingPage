@@ -9,11 +9,16 @@ export default function About() {
           <div className="relative">
             <div className="relative h-[500px] rounded-lg overflow-hidden shadow-xl">
               <Image
-                src="/about.png"
-                alt="About PT Adya Culinary Ventures"
+                src="/owner.jpeg"
+                alt="Adya Tanaya Pinasthika - Founder PT Adya Culinary Ventures"
                 fill
-                className="object-cover"
+                className="object-cover object-center"
               />
+              {/* Name overlay at bottom */}
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1e3a2f]/90 to-transparent px-6 py-5">
+                <p className="text-white font-bold text-lg leading-tight">Adya Tanaya Pinasthika</p>
+                <p className="text-[#c9a84c] text-sm tracking-wider mt-0.5">Founder & CEO</p>
+              </div>
             </div>
             {/* Floating badge */}
             <div className="absolute -bottom-6 -right-6 bg-[#1e3a2f] text-white px-6 py-4 rounded shadow-lg">
