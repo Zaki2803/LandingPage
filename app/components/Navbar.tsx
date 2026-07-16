@@ -10,9 +10,24 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
         {/* Logo */}
         <div className="flex items-center gap-2">
-          <div className="hidden md:block">
-            <p className="text-white text-xs font-semibold tracking-widest leading-tight">PT ADYA</p>
+          {/* Mobile: tampilkan nama PT */}
+          <div className="md:hidden">
+            <p className="text-white text-sm font-bold tracking-widest leading-tight">PT ADYA</p>
             <p className="text-[#c9a84c] text-[10px] tracking-widest">CULINARY VENTURES</p>
+          </div>
+          {/* Desktop: tampilkan logo + nama */}
+          <div className="hidden md:flex items-center gap-2">
+            <Image
+              src="/logo.png"
+              alt="PT Adya Culinary Ventures"
+              width={48}
+              height={48}
+              className="object-contain"
+            />
+            <div>
+              <p className="text-white text-xs font-bold tracking-widest leading-tight">PT ADYA</p>
+              <p className="text-[#c9a84c] text-[10px] tracking-widest">CULINARY VENTURES</p>
+            </div>
           </div>
         </div>
 
