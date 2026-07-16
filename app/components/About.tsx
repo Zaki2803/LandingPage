@@ -12,7 +12,7 @@ export default function About() {
                 src="/owner.jpeg"
                 alt="Adya Tanaya Pinasthika - Founder PT Adya Culinary Ventures"
                 fill
-                className="object-cover object-center"
+                className="object-cover object-[center_19%]"
               />
               {/* Name overlay at bottom */}
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1e3a2f]/90 to-transparent px-6 py-5">

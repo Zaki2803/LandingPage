@@ -1,12 +1,12 @@
 import Image from "next/image";
 
 const products = [
-  { img: "/produtc1.png", name: "Nasi Liwet Spesial", category: "Indonesian Cuisine", price: "Rp 85.000" },
-  { img: "/product2.png", name: "Grilled Salmon", category: "Western Cuisine", price: "Rp 145.000" },
+  { img: "/produtc1.png", name: "Pizza", category: "Indonesian Cuisine", price: "Rp 85.000" },
+  { img: "/product2.png", name: "Steak Wagyu a5", category: "Western Cuisine", price: "Rp 145.000" },
   { img: "/product3.png", name: "Gourmet Burger", category: "Fast Premium", price: "Rp 95.000" },
-  { img: "/product4.png", name: "Ayam Bakar Madu", category: "Indonesian Cuisine", price: "Rp 75.000" },
+  { img: "/product4.png", name: "Pancake Blueberry", category: "Indonesian Cuisine", price: "Rp 75.000" },
   { img: "/product5.png", name: "Pasta Carbonara", category: "Italian Cuisine", price: "Rp 110.000" },
-  { img: "/product6.png", name: "Beef Rendang", category: "Indonesian Cuisine", price: "Rp 90.000" },
+  { img: "/product6.png", name: "Burger", category: "Indonesian Cuisine", price: "Rp 90.000" },
 ];
 
 export default function Products() {
